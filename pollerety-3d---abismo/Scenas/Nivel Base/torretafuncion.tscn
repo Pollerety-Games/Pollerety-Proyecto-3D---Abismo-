@@ -1,7 +1,8 @@
 [gd_scene format=3 uid="uid://f1j7xolpoxos"]
 
 [ext_resource type="PackedScene" uid="uid://brdj6rxa4uq8c" path="res://Scenas/jugador/jugador.tscn" id="1_cjpe5"]
-[ext_resource type="PackedScene" uid="uid://dx3xgqljj7f5m" path="res://Scenas/torreta/Torreta.tscn" id="2_3qw2l"]
+[ext_resource type="PackedScene" uid="uid://dx3xgqljj7f5m" path="res://Scenas/torreta/torreta.tscn" id="2_3qw2l"]
+[ext_resource type="Script" uid="uid://bfmstsy01x3gv" path="res://Scripts/CambioTorreta/CambioDeTorretita.gd" id="2_42lbe"]
 
 [sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_cjpe5"]
 sky_horizon_color = Color(0.66224277, 0.6717428, 0.6867428, 1)
@@ -42,5 +43,11 @@ mesh = SubResource("BoxMesh_ogq8d")
 [node name="CollisionShape3D" type="CollisionShape3D" parent="Piso/StaticBody3D" unique_id=304984491]
 shape = SubResource("BoxShape3D_mbpt0")
 
-[node name="Torreta" parent="." unique_id=1514297270 instance=ExtResource("2_3qw2l")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9.829952, 0.036148548, -1.2433729)
+[node name="Grupo de torretas" type="Node" parent="." unique_id=51979278]
+script = ExtResource("2_42lbe")
+
+[node name="TorretaNort" parent="Grupo de torretas" unique_id=1514297270 instance=ExtResource("2_3qw2l")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9.829952, 0.036148548, -1.9646958)
+
+[node name="TorretaSur" parent="Grupo de torretas" unique_id=489334553 instance=ExtResource("2_3qw2l")]
+transform = Transform3D(-0.99976355, 0, 0.02174513, 0, 1, 0, -0.02174513, 0, -0.99976355, 10.209823, 0.072297096, -8.822105)
