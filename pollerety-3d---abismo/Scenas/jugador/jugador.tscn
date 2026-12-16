@@ -1,0 +1,40 @@
+[gd_scene format=3 uid="uid://brdj6rxa4uq8c"]
+
+[ext_resource type="Script" uid="uid://yqst0rvnoths" path="res://Scripts/Jugador/jugador.gd" id="1_0rggh"]
+[ext_resource type="Script" uid="uid://bs25hc1yd1r2k" path="res://Scripts/Componente Moverse/componente_moverse.gd" id="2_tvkdd"]
+[ext_resource type="Script" uid="uid://bwgspocgxmw8f" path="res://Scripts/Componente camara/componente_camara.gd" id="3_o5lcm"]
+[ext_resource type="Script" uid="uid://4svdtf40mlm2" path="res://Scripts/Componente Interactuar/componente_interactuar.gd" id="4_s10or"]
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_ogq8d"]
+
+[node name="Jugador" type="CharacterBody3D" unique_id=473600690 node_paths=PackedStringArray("camara")]
+script = ExtResource("1_0rggh")
+camara = NodePath("Cabeza/Camera3D")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=834304426]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1, 0)
+shape = SubResource("CapsuleShape3D_ogq8d")
+
+[node name="Cabeza" type="Node3D" parent="." unique_id=921755794]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.6, 0)
+
+[node name="Camera3D" type="Camera3D" parent="Cabeza" unique_id=715694219]
+
+[node name="RayCastInteraccion" type="RayCast3D" parent="Cabeza" unique_id=309036991]
+target_position = Vector3(0, 0, -3)
+
+[node name="Componentes" type="Node" parent="." unique_id=586297189]
+
+[node name="ComponenteMoverse" type="Node" parent="Componentes" unique_id=410163357 node_paths=PackedStringArray("jugador")]
+script = ExtResource("2_tvkdd")
+jugador = NodePath("../..")
+
+[node name="ComponenteCamara" type="Node" parent="Componentes" unique_id=264265738 node_paths=PackedStringArray("jugador", "cabeza")]
+script = ExtResource("3_o5lcm")
+jugador = NodePath("../..")
+cabeza = NodePath("../../Cabeza")
+
+[node name="ComponenteInteractuar" type="Node" parent="Componentes" unique_id=221699613 node_paths=PackedStringArray("jugador", "raycast")]
+script = ExtResource("4_s10or")
+jugador = NodePath("../..")
+raycast = NodePath("../../Cabeza/RayCastInteraccion")

@@ -1,0 +1,5 @@
+[gd_scene format=3 uid="uid://cdmf6io2xq26"]
+
+[ext_resource type="PackedScene" uid="uid://b3j55xx46l33" path="res://Modelos/glb/Torreta por partes.glb" id="1_5jqn8"]
+
+[node name="Torreta por partes" unique_id=1446525332 instance=ExtResource("1_5jqn8")]
