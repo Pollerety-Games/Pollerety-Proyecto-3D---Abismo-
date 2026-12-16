@@ -2,6 +2,9 @@
 
 [ext_resource type="Texture2D" uid="uid://dwil1n6j0hivd" path="res://Assets/Gemini_Generated_Image.png" id="1_cq6uv"]
 [ext_resource type="ArrayOccluder3D" uid="uid://cqyg27s3hrcw1" path="res://Scenas/Mundo/Occluder.occ" id="1_r0xl2"]
+[ext_resource type="PackedScene" uid="uid://dx3xgqljj7f5m" path="res://Scenas/torreta/torreta.tscn" id="3_q654d"]
+[ext_resource type="Script" uid="uid://bfmstsy01x3gv" path="res://Scripts/CambioTorreta/CambioDeTorretita.gd" id="3_s6t2t"]
+[ext_resource type="PackedScene" uid="uid://brdj6rxa4uq8c" path="res://Scenas/jugador/jugador.tscn" id="4_37e87"]
 
 [sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_cq6uv"]
 sky_top_color = Color(0.2901961, 0.3647059, 0.43137255, 1)
@@ -1238,3 +1241,15 @@ mesh = SubResource("PlaneMesh_cq6uv")
 transform = Transform3D(-1.8927518e-07, -0.54874486, 1.7162294e-07, -4.3301115, 2.3986399e-08, 0, 0, 4.7972797e-08, 1.9631376, 27.508535, 45.554924, -17.553242)
 cast_shadow = 0
 mesh = SubResource("PlaneMesh_cq6uv")
+
+[node name="Grupo de torretas" type="Node" parent="." unique_id=51979278]
+script = ExtResource("3_s6t2t")
+
+[node name="TorretaNort" parent="Grupo de torretas" unique_id=1514297270 instance=ExtResource("3_q654d")]
+transform = Transform3D(1.1924881e-08, 0, -1, 0, 1, 0, 1, 0, 1.1924881e-08, -12.021469, 17.948061, -0.29337263)
+
+[node name="TorretaSur" parent="Grupo de torretas" unique_id=489334553 instance=ExtResource("3_q654d")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 11.784736, 17.912508, -0.0032362938)
+
+[node name="Jugador" parent="." unique_id=473600690 instance=ExtResource("4_37e87")]
+transform = Transform3D(1.192488e-08, 0, -0.99999994, 0, 1, 0, 0.99999994, 0, 1.192488e-08, -13.540754, 18.45065, -0.12611997)
