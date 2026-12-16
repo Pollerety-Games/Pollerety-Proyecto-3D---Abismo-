@@ -15,14 +15,6 @@ sky_material = SubResource("ProceduralSkyMaterial_cjpe5")
 background_mode = 2
 sky = SubResource("Sky_3qw2l")
 
-[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_j5jtg"]
-albedo_color = Color(0.29219002, 0.29219005, 0.29219002, 1)
-
-[sub_resource type="BoxMesh" id="BoxMesh_ogq8d"]
-material = SubResource("StandardMaterial3D_j5jtg")
-
-[sub_resource type="BoxShape3D" id="BoxShape3D_mbpt0"]
-
 [node name="mundo" type="Node3D" unique_id=2102806287]
 
 [node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=414175515]
@@ -34,20 +26,11 @@ shadow_enabled = true
 
 [node name="Jugador" parent="." unique_id=473600690 instance=ExtResource("1_cjpe5")]
 
-[node name="Piso" type="MeshInstance3D" parent="." unique_id=1294253175]
-transform = Transform3D(35.28908, 0, 0, 0, 1, 0, 0, 0, 27.484285, 0, -0.46385145, 0)
-mesh = SubResource("BoxMesh_ogq8d")
-
-[node name="StaticBody3D" type="StaticBody3D" parent="Piso" unique_id=1055743365]
-
-[node name="CollisionShape3D" type="CollisionShape3D" parent="Piso/StaticBody3D" unique_id=304984491]
-shape = SubResource("BoxShape3D_mbpt0")
-
 [node name="Grupo de torretas" type="Node" parent="." unique_id=51979278]
 script = ExtResource("2_42lbe")
 
 [node name="TorretaNort" parent="Grupo de torretas" unique_id=1514297270 instance=ExtResource("2_3qw2l")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9.829952, 0.036148548, -1.9646958)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9.829952, 20.02041, -1.9646958)
 
 [node name="TorretaSur" parent="Grupo de torretas" unique_id=489334553 instance=ExtResource("2_3qw2l")]
-transform = Transform3D(-0.99976355, 0, 0.02174513, 0, 1, 0, -0.02174513, 0, -0.99976355, 10.209823, 0.072297096, -8.822105)
+transform = Transform3D(-0.99976355, 0, 0.02174513, 0, 1, 0, -0.02174513, 0, -0.99976355, 10.209823, 20.05656, -8.822105)
