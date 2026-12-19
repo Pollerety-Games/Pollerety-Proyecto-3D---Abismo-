@@ -43,12 +43,12 @@ shader_parameter/atm_darkness = 0.5
 shader_parameter/atm_sun_intensity = 18.0
 shader_parameter/atm_day_tint = Color(0.807843, 0.909804, 1, 1)
 shader_parameter/atm_horizon_light_tint = Color(0.980392, 0.635294, 0.462745, 1)
-shader_parameter/atm_night_tint = Color(0, 0, 0, 0)
+shader_parameter/atm_night_tint = Color(0.168627, 0.2, 0.25098, 1)
 shader_parameter/atm_level_params = Vector3(1, 0, 0)
 shader_parameter/atm_thickness = 0.7
 shader_parameter/atm_beta_ray = Vector3(5.804544e-06, 1.3562913e-05, 3.311258e-05)
 shader_parameter/atm_beta_mie = Vector3(3.038e-08, 3.038e-08, 3.038e-08)
-shader_parameter/sun_light_color = Color(0.99987155, 0.9969363, 0.9954655, 1)
+shader_parameter/sun_light_color = Color(0.98, 0.523, 0.294, 1)
 shader_parameter/sun_disk_color = Color(0.996094, 0.541334, 0.140076, 1)
 shader_parameter/sun_disk_intensity = 30.0
 shader_parameter/sun_disk_size = 0.02
@@ -70,7 +70,7 @@ shader_parameter/starmap_flip_u = false
 shader_parameter/starmap_flip_v = false
 shader_parameter/starmap_alignment = Vector3(2.68288, -0.25891, 0.40101)
 shader_parameter/star_rotation_offset = 9.38899
-shader_parameter/star_rotation = -12.345536039064818
+shader_parameter/star_rotation = -14.440289074133041
 shader_parameter/star_tilt = -1.2915436464758039
 shader_parameter/star_field_color = Color(1, 1, 1, 1)
 shader_parameter/star_field_texture = ExtResource("7_awww3")
@@ -86,8 +86,8 @@ shader_parameter/cirrus_absorption = 2.0
 shader_parameter/cirrus_sky_tint_fade = 0.5
 shader_parameter/cirrus_size = 1.0
 shader_parameter/cirrus_uv = Vector2(0.16, 0.11)
-shader_parameter/cirrus_position1 = Vector2(0.22202893, 0.22202893)
-shader_parameter/cirrus_position2 = Vector2(0.22202893, 0.22202893)
+shader_parameter/cirrus_position1 = Vector2(0.6474172, 0.6474172)
+shader_parameter/cirrus_position2 = Vector2(0.6474172, 0.6474172)
 shader_parameter/cirrus_texture = ExtResource("3_3xsbl")
 shader_parameter/cumulus_visible = true
 shader_parameter/cumulus_intensity = 0.6
@@ -97,7 +97,7 @@ shader_parameter/cumulus_absorption = 2.0
 shader_parameter/cumulus_noise_freq = 2.7
 shader_parameter/cumulus_sky_tint_fade = 0.0
 shader_parameter/cumulus_size = 0.5
-shader_parameter/cumulus_position = Vector2(11.122325, 11.122325)
+shader_parameter/cumulus_position = Vector2(13.257194, 13.257194)
 shader_parameter/cumulus_texture = ExtResource("4_2wn6k")
 shader_parameter/cumulus_partial_mie_phase = Vector3(0.957564, 1.042436, 0.412)
 shader_parameter/cumulus_mie_intensity = 1.0
@@ -107,14 +107,15 @@ shader_parameter/azimuthal_grid_rotation_offset = 0.03
 shader_parameter/show_equatorial_grid = false
 shader_parameter/equatorial_grid_color = Color(0, 0.75, 1, 1)
 shader_parameter/equatorial_grid_rotation_offset = 0.03
-shader_parameter/moon_matrix = Basis(-0.9681933, -0.24051057, -0.06896529, -0.060590457, 0.492813, -0.868023, 0.24275573, -0.83623546, -0.49171093)
+shader_parameter/moon_matrix = Basis(0.652266, -0.72862685, -0.20893037, -0.16070506, 0.13643827, -0.97752666, 0.7407583, 0.67118365, -0.02809998)
 
 [sub_resource type="Sky" id="Sky_jmlfs"]
 sky_material = SubResource("ShaderMaterial_lh4sv")
 
 [sub_resource type="Environment" id="Environment_1lrx2"]
 sky = SubResource("Sky_jmlfs")
-ambient_light_color = Color(0.89667344, 0.8940412, 0.89272213, 1)
+ambient_light_color = Color(0.23515604, 0.27890667, 0.35, 1)
+ambient_light_sky_contribution = 0.7
 
 [sub_resource type="CameraAttributesPractical" id="CameraAttributesPractical_e34ol"]
 
@@ -182,33 +183,34 @@ environment = SubResource("Environment_1lrx2")
 camera_attributes = SubResource("CameraAttributesPractical_e34ol")
 script = ExtResource("9_oxypq")
 fog_enabled = false
-current_time = 15.202226666664282
+current_time = 23.181746666666758
 wind_direction = 2.35619451204804
 metadata/_custom_type_script = "uid://deo0gxkmk2ahd"
 
 [node name="SunLight" type="DirectionalLight3D" parent="WorldEnvironment/Sky3D" unique_id=320493709]
-transform = Transform3D(0.5898582, 0.40116018, -0.7008122, 0, 0.8678715, 0.49678862, 0.8075068, -0.29303482, 0.51192117, -0.7008122, 0.49678862, 0.51192117)
-light_color = Color(0.99987155, 0.9969363, 0.9954655, 1)
-shadow_enabled = true
+transform = Transform3D(0.4189015, -0.8877612, -0.19079249, 0, 0.21011655, -0.9776764, 0.9080317, 0.4095501, 0.08801814, -0.19079247, -0.97767633, 0.088018134)
+light_color = Color(0.98, 0.523, 0.294, 1)
+light_energy = 0.0
 
 [node name="MoonLight" type="DirectionalLight3D" parent="WorldEnvironment/Sky3D" unique_id=597143666]
-transform = Transform3D(0, -0.9700874, 0.24275576, -0.50687283, -0.20926051, -0.8362356, 0.8620208, -0.1230463, -0.491711, 0.24275576, -0.8362356, -0.491711)
+transform = Transform3D(0, -0.6717716, 0.74075836, -0.04182967, 0.74011, 0.67118365, -0.9991247, -0.03098568, -0.028099988, 0.74075836, 0.67118365, -0.028099988)
 light_color = Color(0.572549, 0.776471, 0.956863, 1)
-light_energy = 0.0
+light_energy = 0.2013551
+shadow_enabled = true
 
 [node name="SkyDome" type="Node" parent="WorldEnvironment/Sky3D" unique_id=1328371884]
 script = ExtResource("10_b20q2")
-sun_azimuth = -4.081506
-sun_altitude = -1.0509018
-moon_azimuth = -0.45859173
-moon_altitude = -2.5611784
+sun_azimuth = -4.2801538
+sun_altitude = -2.9298985
+moon_azimuth = -1.5328804
+moon_altitude = -0.834992
 fog_visible = false
 wind_direction = 2.35619451204804
 
 [node name="TimeOfDay" type="Node" parent="WorldEnvironment/Sky3D" unique_id=935314371]
 script = ExtResource("11_3rusp")
 dome_path = NodePath("../SkyDome")
-current_time = 15.202226666664282
+current_time = 23.181746666666758
 day = 16
 
 [node name="CSGCombiner3D" type="CSGCombiner3D" parent="." unique_id=1929580049]
@@ -1369,10 +1371,7 @@ mesh = SubResource("PlaneMesh_cq6uv")
 script = ExtResource("3_s6t2t")
 
 [node name="TorretaNort" parent="Grupo de torretas" unique_id=1514297270 instance=ExtResource("3_q654d")]
-transform = Transform3D(1.1924881e-08, 0, -1, 0, 1, 0, 1, 0, 1.1924881e-08, -11.992166, 17.948061, -0.29337263)
-
-[node name="TorretaNort2" parent="Grupo de torretas" unique_id=1230372274 instance=ExtResource("3_q654d")]
-transform = Transform3D(1.1924881e-08, 0, -1, 0, 1, 0, 1, 0, 1.1924881e-08, -11.992166, 17.948061, -0.29337263)
+transform = Transform3D(1.1924881e-08, 0, -1, 0, 1, 0, 1, 0, 1.1924881e-08, -11.410485, 17.948061, -0.29337263)
 
 [node name="TorretaSur" parent="Grupo de torretas" unique_id=489334553 instance=ExtResource("3_q654d")]
 transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 11.784736, 17.912508, -0.0032362938)
