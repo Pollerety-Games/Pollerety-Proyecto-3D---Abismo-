@@ -23,6 +23,12 @@ fog_density = 0.004
 fog_height_density = 0.5
 volumetric_fog_enabled = true
 
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_f7osi"]
+albedo_color = Color(0.9529412, 0.69803923, 0.16078432, 1)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_s6t2t"]
+albedo_color = Color(0.0627451, 0.24705882, 0.4745098, 1)
+
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_2dd1r"]
 albedo_color = Color(0.09019608, 0.36862746, 0, 1)
 
@@ -88,6 +94,7 @@ use_collision = true
 [node name="Torre_A" type="CSGBox3D" parent="CSGCombiner3D" unique_id=2115037700]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -13, 14, 0)
 size = Vector3(4, 8, 4)
+material = SubResource("StandardMaterial3D_f7osi")
 
 [node name="Ventana_A" type="CSGBox3D" parent="CSGCombiner3D/Torre_A" unique_id=610453513]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.6, 2.5, 0)
@@ -96,6 +103,7 @@ size = Vector3(1, 1.2, 2.2)
 [node name="Torre_B" type="CSGBox3D" parent="CSGCombiner3D" unique_id=1238598145]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 13, 14, 0)
 size = Vector3(4, 8, 4)
+material = SubResource("StandardMaterial3D_s6t2t")
 
 [node name="Ventana_B" type="CSGBox3D" parent="CSGCombiner3D/Torre_B" unique_id=403253552]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.6, 2.5, 0)
