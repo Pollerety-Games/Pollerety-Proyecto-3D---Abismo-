@@ -1251,7 +1251,7 @@ script = ExtResource("3_s6t2t")
 transform = Transform3D(1.1924881e-08, 0, -1, 0, 1, 0, 1, 0, 1.1924881e-08, -11.653473, 17.948061, -0.29337263)
 
 [node name="TorretaSur" parent="Grupo de torretas" unique_id=489334553 instance=ExtResource("3_q654d")]
-transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 11.784736, 17.912508, -0.0032362938)
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 11.811709, 17.912508, -0.0032362938)
 
 [node name="Jugador" parent="." unique_id=473600690 instance=ExtResource("4_37e87")]
 transform = Transform3D(1.192488e-08, 0, -0.99999994, 0, 1, 0, 0.99999994, 0, 1.192488e-08, -13.540754, 18.45065, -0.12611997)
