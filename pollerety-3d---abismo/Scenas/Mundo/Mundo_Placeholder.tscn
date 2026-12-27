@@ -106,7 +106,7 @@ size = Vector3(4, 8, 4)
 material = SubResource("StandardMaterial3D_s6t2t")
 
 [node name="Ventana_B" type="CSGBox3D" parent="CSGCombiner3D/Torre_B" unique_id=403253552]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.6, 2.5, 0)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.5848103, 2.5, 0)
 size = Vector3(1, 1.2, 2.2)
 
 [node name="Bloque_A" type="CSGBox3D" parent="CSGCombiner3D" unique_id=2088924159]
