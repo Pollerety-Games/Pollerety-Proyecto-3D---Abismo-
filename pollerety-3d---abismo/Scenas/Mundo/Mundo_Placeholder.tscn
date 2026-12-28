@@ -23,7 +23,6 @@ fog_density = 0.004
 fog_sky_affect = 0.0
 fog_height = 1.5
 fog_height_density = 1.5
-volumetric_fog_enabled = true
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_f7osi"]
 albedo_color = Color(0.9529412, 0.69803923, 0.16078432, 1)
