@@ -20,7 +20,9 @@ sky = SubResource("Sky_q5r7y")
 fog_enabled = true
 fog_light_color = Color(0.62352943, 0.69411767, 0.7411765, 1)
 fog_density = 0.004
-fog_height_density = 0.5
+fog_sky_affect = 0.0
+fog_height = 1.5
+fog_height_density = 1.5
 volumetric_fog_enabled = true
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_f7osi"]
@@ -132,6 +134,11 @@ material = SubResource("StandardMaterial3D_2dd1r")
 
 [node name="Meseta_B" type="CSGBox3D" parent="CSGCombiner3D" unique_id=1252613459]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 62, -17.825203, 0)
+size = Vector3(80, 80, 120)
+material = SubResource("StandardMaterial3D_8aw1e")
+
+[node name="Piso" type="CSGBox3D" parent="CSGCombiner3D" unique_id=1558197005]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -13.254257, -44.735943, 0)
 size = Vector3(80, 80, 120)
 material = SubResource("StandardMaterial3D_8aw1e")
 
