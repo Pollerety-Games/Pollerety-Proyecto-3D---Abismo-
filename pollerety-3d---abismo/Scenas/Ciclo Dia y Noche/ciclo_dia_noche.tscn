@@ -1,0 +1,29 @@
+[gd_scene format=3 uid="uid://ci60dnssg2qg5"]
+
+[ext_resource type="Script" uid="uid://csf46crfk3p67" path="res://Scripts/CicloDiaNoche/ciclo_dia_noche.gd" id="1_773g8"]
+[ext_resource type="Script" uid="uid://dw72wj6f2rhje" path="res://Scripts/RotarAstros/componente_rotar_astros.gd" id="2_75cs5"]
+[ext_resource type="Script" uid="uid://gy3jbvlftd2v" path="res://Scripts/RotarAtmosfera/componente_atmosfera.gd" id="3_esms1"]
+
+[node name="CicloDiaNoche" type="Node3D" unique_id=397062788]
+script = ExtResource("1_773g8")
+
+[node name="PivoteCeleste" type="Node3D" parent="." unique_id=1440304524]
+
+[node name="Sol" type="DirectionalLight3D" parent="PivoteCeleste" unique_id=1273427348]
+shadow_enabled = true
+
+[node name="Luna" type="DirectionalLight3D" parent="PivoteCeleste" unique_id=1529000322]
+transform = Transform3D(1, 0, 0, 0, -1, 8.742278e-08, 0, -8.742278e-08, -1, 0, 0, 0)
+
+[node name="Componentes" type="Node" parent="." unique_id=413531542]
+
+[node name="ComponenteRotarAstros" type="Node" parent="Componentes" unique_id=1790976418 node_paths=PackedStringArray("ciclo", "pivote_celeste", "sol", "luna")]
+script = ExtResource("2_75cs5")
+ciclo = NodePath("../..")
+pivote_celeste = NodePath("../../PivoteCeleste")
+sol = NodePath("../../PivoteCeleste/Sol")
+luna = NodePath("../../PivoteCeleste/Luna")
+
+[node name="ComponenteAtmosfera" type="Node" parent="Componentes" unique_id=1710921209 node_paths=PackedStringArray("ciclo")]
+script = ExtResource("3_esms1")
+ciclo = NodePath("../..")

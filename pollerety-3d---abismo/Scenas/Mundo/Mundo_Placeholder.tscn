@@ -5,6 +5,7 @@
 [ext_resource type="PackedScene" uid="uid://dx3xgqljj7f5m" path="res://Scenas/torreta/torreta.tscn" id="3_q654d"]
 [ext_resource type="Script" uid="uid://bfmstsy01x3gv" path="res://Scripts/CambioTorreta/CambioDeTorretita.gd" id="3_s6t2t"]
 [ext_resource type="PackedScene" uid="uid://brdj6rxa4uq8c" path="res://Scenas/jugador/jugador.tscn" id="4_37e87"]
+[ext_resource type="PackedScene" uid="uid://ci60dnssg2qg5" path="res://Scenas/Ciclo Dia y Noche/ciclo_dia_noche.tscn" id="6_exntr"]
 
 [sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_cq6uv"]
 sky_top_color = Color(0.2901961, 0.3647059, 0.43137255, 1)
@@ -1261,3 +1262,6 @@ transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 11.6
 
 [node name="Jugador" parent="." unique_id=473600690 instance=ExtResource("4_37e87")]
 transform = Transform3D(1.192488e-08, 0, -0.99999994, 0, 1, 0, 0.99999994, 0, 1.192488e-08, -13.540754, 18.45065, -0.12611997)
+
+[node name="CicloDiaNoche" parent="." unique_id=397062788 node_paths=PackedStringArray("world_environment") instance=ExtResource("6_exntr")]
+world_environment = NodePath("../WorldEnvironment")
