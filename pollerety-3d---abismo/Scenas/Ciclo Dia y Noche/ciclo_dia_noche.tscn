@@ -2,7 +2,19 @@
 
 [ext_resource type="Script" uid="uid://csf46crfk3p67" path="res://Scripts/CicloDiaNoche/ciclo_dia_noche.gd" id="1_773g8"]
 [ext_resource type="Script" uid="uid://dw72wj6f2rhje" path="res://Scripts/RotarAstros/componente_rotar_astros.gd" id="2_75cs5"]
+[ext_resource type="Texture2D" uid="uid://d2cyibcubdtpy" path="res://Assets/Luna/Luna.png" id="2_esms1"]
 [ext_resource type="Script" uid="uid://gy3jbvlftd2v" path="res://Scripts/RotarAtmosfera/componente_atmosfera.gd" id="3_esms1"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_75cs5"]
+transparency = 1
+shading_mode = 0
+disable_fog = true
+albedo_color = Color(0.7109375, 0.7109375, 0.7109375, 1)
+albedo_texture = ExtResource("2_esms1")
+billboard_mode = 1
+
+[sub_resource type="QuadMesh" id="QuadMesh_75cs5"]
+size = Vector2(80, 80)
 
 [node name="CicloDiaNoche" type="Node3D" unique_id=397062788]
 script = ExtResource("1_773g8")
@@ -15,6 +27,12 @@ shadow_enabled = true
 [node name="Luna" type="DirectionalLight3D" parent="PivoteCeleste" unique_id=1529000322]
 transform = Transform3D(1, 0, 0, 0, -1, 8.742278e-08, 0, -8.742278e-08, -1, 0, 0, 0)
 sky_mode = 1
+
+[node name="LunaVisual" type="MeshInstance3D" parent="PivoteCeleste/Luna" unique_id=626774658]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 800)
+material_override = SubResource("StandardMaterial3D_75cs5")
+cast_shadow = 0
+mesh = SubResource("QuadMesh_75cs5")
 
 [node name="Componentes" type="Node" parent="." unique_id=413531542]
 
