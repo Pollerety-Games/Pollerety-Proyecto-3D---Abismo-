@@ -13,6 +13,9 @@ signal fase_cambiada(es_de_dia: bool)
 @export var world_environment: WorldEnvironment
 # Opcional: si querés ver la hora actual en pantalla mientras probás, arrastrá un Label acá
 @export var label_reloj: Label
+# Lista de sprites de fondo (Fondo_A, Fondo_B, etc.) para oscurecerlos parejo según la hora
+@export var fondos_sprite: Array[Sprite3D] = []
+
 
 # --- CONFIGURACIÓN DEL TIEMPO ---
 @export_group("Tiempo")

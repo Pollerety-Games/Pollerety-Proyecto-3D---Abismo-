@@ -1263,5 +1263,6 @@ transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 11.6
 [node name="Jugador" parent="." unique_id=473600690 instance=ExtResource("4_37e87")]
 transform = Transform3D(1.192488e-08, 0, -0.99999994, 0, 1, 0, 0.99999994, 0, 1.192488e-08, -13.540754, 18.45065, -0.12611997)
 
-[node name="CicloDiaNoche" parent="." unique_id=397062788 node_paths=PackedStringArray("world_environment") instance=ExtResource("6_exntr")]
+[node name="CicloDiaNoche" parent="." unique_id=397062788 node_paths=PackedStringArray("world_environment", "fondos_sprite") instance=ExtResource("6_exntr")]
 world_environment = NodePath("../WorldEnvironment")
+fondos_sprite = [NodePath("../Entorno_Fondo/Montanas_Fondo/Fondo_A"), NodePath("../Entorno_Fondo/Montanas_Fondo/Fondo_B")]
